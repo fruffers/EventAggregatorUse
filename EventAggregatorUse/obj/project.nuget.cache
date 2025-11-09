@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "M4Hb+eoDNV4=",
+  "success": true,
+  "projectFilePath": "F:\\Code\\EventAggregatorUse\\EventAggregatorUse\\EventAggregatorUse\\EventAggregatorUse.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bilou\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.1\\microsoft.extensions.dependencyinjection.abstractions.8.0.1.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.122\\microsoft.xaml.behaviors.wpf.1.1.122.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\prism.container.abstractions\\9.0.106\\prism.container.abstractions.9.0.106.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\prism.core\\9.0.537\\prism.core.9.0.537.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\prism.events\\9.0.537\\prism.events.9.0.537.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\prism.forms\\9.0.537\\prism.forms.9.0.537.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\prism.wpf\\9.0.537\\prism.wpf.9.0.537.nupkg.sha512",
+    "C:\\Users\\bilou\\.nuget\\packages\\xamarin.forms\\5.0.0.2401\\xamarin.forms.5.0.0.2401.nupkg.sha512"
+  ],
+  "logs": []
+}
